@@ -1,0 +1,36 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.16/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.16",
+  "version": "0.1.0",
+  "id": "3122df75-69cb-46f0-8f33-ec09443c8d4d",
+  "packageName": "com.askme.teamsbot",
+  "developer": {
+    "name": "AskMe",
+    "websiteUrl": "https://example.com",
+    "privacyUrl": "https://example.com/privacy",
+    "termsOfUseUrl": "https://example.com/terms"
+  },
+  "name": {
+    "short": "AskMe Bot",
+    "full": "AskMe Teams Bot"
+  },
+  "description": {
+    "short": "Mention me to ask a question.",
+    "full": "A Teams bot that replies when you @mention it, powered by an AWS Bedrock AgentCore agent."
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "accentColor": "#0078D4",
+  "bots": [
+    {
+      "botId": "3122df75-69cb-46f0-8f33-ec09443c8d4d",
+      "scopes": ["team", "groupChat", "personal"],
+      "supportsFiles": false,
+      "isNotificationOnly": false
+    }
+  ],
+  "permissions": ["identity", "messageTeamMembers"],
+  "validDomains": []
+}
